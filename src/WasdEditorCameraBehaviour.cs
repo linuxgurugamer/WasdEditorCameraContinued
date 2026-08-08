@@ -522,7 +522,7 @@ namespace WasdEditorCamera
                 vel += (acc - config.friction * vel) * Time.deltaTime;
                 var delta = vel * Time.deltaTime;
                 EditorLogic.fetch.editorCamera.transform.rotation = rot;
-                if (!movePart && EditorLogic.SelectedPart != null && EditorLogic.fetch.EditorConstructionMode == ConstructionMode.Place
+                if (!movePart && EditorLogic.SelectedPart != null && EditorLogic.SelectedPart != EditorLogic.RootPart && EditorLogic.fetch.EditorConstructionMode == ConstructionMode.Place
                     && (delta != Vector3.zero || dx != 0 || dy != 0))
                 {
                     movePart = true;
